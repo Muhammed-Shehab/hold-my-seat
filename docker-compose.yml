@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: hold-my-seat-db
+    environment:
+      POSTGRES_DB: holdmyseat
+      POSTGRES_USER: holdmyseat
+      POSTGRES_PASSWORD: holdmyseat
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
